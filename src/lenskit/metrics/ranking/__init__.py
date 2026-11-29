@@ -20,6 +20,7 @@ from ._pop import MeanPopRank
 from ._pr import Precision, Recall
 from ._rbp import RBP, rank_biased_precision
 from ._recip import RecipRank
+from ._signed import SignedNDCG
 from ._weighting import GeometricRankWeight, LogRankWeight, RankWeight
 
 __all__ = [
@@ -42,6 +43,7 @@ __all__ = [
     "RankingMetricBase",
     "Recall",
     "RecipRank",
+    "SignedNDCG",
     "log_rank_biased_precision",
     "rank_biased_precision",
 ]

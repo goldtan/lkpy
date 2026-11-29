@@ -38,6 +38,7 @@ from .ranking import (
     RankWeight,
     Recall,
     RecipRank,
+    SignedNDCG,
 )
 from .reranking import least_item_promoted, rank_biased_overlap
 
@@ -72,6 +73,7 @@ __all__ = [
     "RunAnalysis",
     "RunAnalysisResult",
     "RunMetrics",
+    "SignedNDCG",
     "TestItemCount",
     "UniqueItemCount",
     "least_item_promoted",
